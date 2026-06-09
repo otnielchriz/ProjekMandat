@@ -499,3 +499,61 @@ WITH (
     CODEPAGE = '65001',
     TABLOCK
 );
+
+
+
+-- Insert test data
+INSERT INTO ref_users (
+    user_id, nama_lengkap, email, password_hash, no_hp,
+    kota, provinsi, pendidikan_terakhir, jurusan,
+    is_verified, is_active, login_gagal, is_locked,
+    cv_path, created_at, updated_at
+)
+VALUES
+(1001,'Fajar Nugroho','user1001@email.com','a722c63db8ec8625af6cf71cb8c2d939','081234567001','Semarang','Jawa Tengah','S1','Teknik Informatika',1,1,0,0,'cv/user_1001.pdf','2025-06-01','2025-06-05'),
+
+(1002,'Nadia Putri','user1002@email.com','c1572d05424d0ecb2a65ec6a82aeacbf','081234567002','Bandung','Jawa Barat','D3','Sistem Informasi',1,1,1,0,NULL,'2025-06-02','2025-06-06'),
+
+(1003,'Rizal Maulana','user1003@email.com','3afc79b597f88a72528e864cf81856d2','081234567003','Surabaya','Jawa Timur','S1','Data Science',1,1,0,0,'cv/user_1003.pdf','2025-06-03','2025-06-07'),
+
+(1004,'Putri Maharani','user1004@email.com','fc2921d9057ac44e549efaf0048b2512','081234567004','Yogyakarta','DI Yogyakarta','S2','Statistika',1,1,0,0,NULL,'2025-06-04','2025-06-08'),
+
+(1005,'Arif Setiawan','user1005@email.com','d35f6fa9a79434bcd17f8049714ebfcb','081234567005','Malang','Jawa Timur','S1','Teknik Elektro',1,1,2,0,'cv/user_1005.pdf','2025-06-05','2025-06-09'),
+
+(1006,'Dewi Lestari','user1006@email.com','e9568c9ea43ab05188410a7cf85f9f5e','081234567006','Bogor','Jawa Barat','D3','Manajemen Informatika',0,1,0,0,NULL,'2025-06-06','2025-06-10'),
+
+(1007,'Bagus Pratama','user1007@email.com','8c96c3884a827355aed2c0f744594a52','081234567007','Medan','Sumatera Utara','SMA/SMK','Teknik Komputer',1,1,0,0,'cv/user_1007.pdf','2025-06-07','2025-06-11'),
+
+(1008,'Salsa Nabila','user1008@email.com','ccd3cd18225730c5edfc69f964b9d7b3','081234567008','Palembang','Sumatera Selatan','S1','Sistem Informasi',1,1,0,0,NULL,'2025-06-08','2025-06-12'),
+
+(1009,'Yoga Prakoso','user1009@email.com','c28cce9cbd2daf76f10eb54478bb0454','081234567009','Tangerang','Banten','S1','Informatika',1,1,1,0,'cv/user_1009.pdf','2025-06-09','2025-06-13'),
+
+(1010,'Aulia Rahman','user1010@email.com','a3224611fd03510682690769d0195d66','081234567010','Bekasi','Jawa Barat','S2','Data Science',1,1,0,0,'cv/user_1010.pdf','2025-06-10','2025-06-14');
+
+
+
+INSERT INTO trx_lamaran (
+    lamaran_id,
+    user_id,
+    lowongan_id,
+    status_id,
+    tanggal_lamar,
+    catatan_pelamar,
+    admin_validator_id,
+    tanggal_validasi,
+    created_at,
+    updated_at
+)
+VALUES
+(2000001,1001,1,1,'2026-06-01','Melamar posisi Data Analyst',1,'2026-06-02','2026-06-01','2026-06-02'),
+(2000002,1002,2,2,'2026-06-01','Memiliki pengalaman SQL dan Python',1,'2026-06-03','2026-06-01','2026-06-03'),
+(2000003,1003,3,3,'2026-06-02','Tertarik pada bidang data science',2,'2026-06-04','2026-06-02','2026-06-04'),
+(2000004,1004,4,1,'2026-06-02','Fresh graduate siap bekerja',2,'2026-06-03','2026-06-02','2026-06-03'),
+(2000005,1005,5,4,'2026-06-03','Berpengalaman internship 1 tahun',1,'2026-06-05','2026-06-03','2026-06-05'),
+(2000006,1006,1,2,'2026-06-03','Menguasai Power BI',3,'2026-06-04','2026-06-03','2026-06-04'),
+(2000007,1007,2,1,'2026-06-04','Siap ditempatkan di seluruh Indonesia',1,'2026-06-05','2026-06-04','2026-06-05'),
+(2000008,1008,3,3,'2026-06-04','Memiliki sertifikasi Data Analytics',2,'2026-06-06','2026-06-04','2026-06-06'),
+(2000009,1009,4,2,'2026-06-05','Aktif mengikuti kompetisi data',3,'2026-06-07','2026-06-05','2026-06-07'),
+(2000010,1010,5,1,'2026-06-05','Tertarik berkarir di bidang teknologi',1,'2026-06-06','2026-06-05','2026-06-06');
+
+

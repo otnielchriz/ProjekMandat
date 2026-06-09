@@ -13,12 +13,16 @@ select TOP 10 * from ref_skill_lowongan
 
 select TOP 10* from trx_hard_skill_user
 select TOP 10* from trx_soft_skill_user
-select TOP 10* from trx_lamaran
+select * from trx_lamaran
 select TOP 10* from trx_project_skill
 select TOP 10* from trx_project_user
 select TOP 10* from trx_ranking_kandidat
 select TOP 10* from trx_sertifikat_skill
 select TOP 10* from trx_sertifikat_user
+
+
+SELECT COUNT(*)
+FROM trx_lamaran;
 
 
 --SP cek misising Value
@@ -63,4 +67,48 @@ BEGIN
 END;
 GO
 
-EXEC sp_check_missing_values 'ref_admin';
+EXEC sp_check_missing_values 'trx_project_user';
+EXEC sp_check_missing_values 'ref_users';
+EXEC sp_check_missing_values 'trx_lamaran';
+
+
+
+--========================================
+--sp ceck duplikat
+CREATE PROCEDURE sp_check_duplicates
+    @TableName NVARCHAR(128),
+    @ColumnName NVARCHAR(128)
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    DECLARE @SQL NVARCHAR(MAX);
+
+    SET @SQL = '
+    SELECT 
+        [' + @ColumnName + '] AS duplicate_value,
+        COUNT(*) AS total_duplicate
+    FROM [' + @TableName + ']
+    GROUP BY [' + @ColumnName + ']
+    HAVING COUNT(*) > 1
+    ORDER BY total_duplicate DESC;
+    ';
+
+    EXEC(@SQL);
+END;
+GO
+
+EXEC sp_check_duplicates 'ref_perusahaan', 'nama_perusahaan';
+EXEC sp_check_duplicates 'ref_users', 'email';
+
+
+
+-- coba insert data baru
+USE ProjekMandat;
+GO
+
+INSERT INTO trx_lamaran (lamaran_id,user_id,lowongan_id,status_id,tanggal_lamar,catatan_pelamar,admin_validator_id,tanggal_validasi,created_at,updated_at)
+VALUES (3000001,655,58,1,GETDATE(),'Data testing incremental ETL',NULL,NULL,GETDATE(),GETDATE());
+
+SELECT COUNT(*)
+FROM ProjekMandat.dbo.trx_lamaran;

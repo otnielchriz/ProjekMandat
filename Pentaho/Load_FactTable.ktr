@@ -460,35 +460,27 @@
     <fields>
       <field>
         <name>lamaran_id</name>
-        <rename/>
       </field>
       <field>
         <name>dim_user_key</name>
-        <rename/>
       </field>
       <field>
         <name>dim_lowongan_key</name>
-        <rename/>
       </field>
       <field>
         <name>dim_perusahaan_key</name>
-        <rename/>
       </field>
       <field>
         <name>dim_status_key</name>
-        <rename/>
       </field>
       <field>
         <name>dim_waktu_key</name>
-        <rename/>
       </field>
       <field>
         <name>total_lamaran</name>
-        <rename/>
       </field>
       <field>
         <name>created_at</name>
-        <rename/>
       </field>
       <select_unspecified>N</select_unspecified>
     </fields>
@@ -517,7 +509,7 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>ProjekMandat_DW</connection>
+    <connection>proojekmandat_dw</connection>
     <sql>SELECT
     l.lamaran_id,
     du.dim_user_key,
@@ -762,7 +754,7 @@ WHERE NOT EXISTS (
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>ProjekMandat_DW</connection>
+    <connection>proojekmandat_dw</connection>
     <schema>dbo</schema>
     <table>fact_lamaran</table>
     <commit>1000</commit>

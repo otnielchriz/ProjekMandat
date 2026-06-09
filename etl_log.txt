@@ -1,0 +1,767 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin\java.exe
+
+C:\Users\hp\Downloads\pdi-ce-11.0.0.0-237 (2)\pdi-ce-11.0.0.0-237\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin\java.exe"  --add-opens=java.base/sun.net.www.protocol.jar=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.file=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.ftp=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.https=ALL-UNNAMED --add-opens=java.base/sun.reflect.misc=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.management/javax.management.openmbean=ALL-UNNAMED --add-opens=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;native-lib\win64;..\native-lib\win64;/bin" -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" "-Dcom.google.protobuf.use_unsafe_pre22_gencode=true" "-Dorg.eclipse.swt.browser.DefaultType=edge" -jar launcher\launcher.jar -lib ..\libswt\win64;native-lib\win64;..\native-lib\win64  -main org.pentaho.di.kitchen.Kitchen -initialDir "C:\Users\hp\Downloads\pdi-ce-11.0.0.0-237 (2)\pdi-ce-11.0.0.0-237\data-integration"\ /file:"C:\Users\hp\Documents\projek_mandat\Pentaho\JobAutomation.kjb" /level:Detailed 
+2026-06-09 18:32:03.938 - Kitchen - Logging is at level : Detailed
+2026-06-09 18:32:03.953 - Kitchen - Start of run.
+2026-06-09 18:32:09.678 - JobAutomation - Start of job execution
+2026-06-09 18:32:09.811 - JobAutomation - exec(0, 0, Start.0)
+2026-06-09 18:32:09.812 - Start - Starting job entry
+2026-06-09 18:32:09.814 - JobAutomation - Starting entry [Transformation DimUser]
+2026-06-09 18:32:09.815 - JobAutomation - exec(1, 0, Transformation DimUser.0)
+2026-06-09 18:32:09.816 - Transformation DimUser - Starting job entry
+2026-06-09 18:32:09.819 - Transformation DimUser - Opening transformation: [file:///C:/Users/hp/Documents/projek_mandat/Pentaho/Load_DimUser.ktr]
+2026-06-09 18:32:09.954 - Transformation DimUser - Starting transformation...(file=${Internal.Entry.Current.Directory}/Load_DimUser.ktr, name=Transformation DimUser, repinfo=null)
+2026-06-09 18:32:09.959 - Transformation DimUser - Using run configuration [Pentaho local]
+2026-06-09 18:32:09.973 - Load_DimUser - Transformation is pre-loaded.
+2026-06-09 18:32:09.983 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2026-06-09 18:32:09.985 - Transformation DimUser - Dispatching started for transformation [Load_DimUser]
+2026-06-09 18:32:09.986 - Transformation DimUser - Nr of arguments detected:0 
+2026-06-09 18:32:09.986 - Transformation DimUser - This is not a replay transformation
+2026-06-09 18:32:09.987 - Transformation DimUser - I found 4 different steps to launch.
+2026-06-09 18:32:09.987 - Transformation DimUser - Allocating rowsets...
+2026-06-09 18:32:09.987 - Transformation DimUser -  Allocating rowsets for step 0 --> Table input
+2026-06-09 18:32:09.988 - Transformation DimUser -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:09.991 - Transformation DimUser - Transformation allocated new rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:09.991 - Transformation DimUser -  Allocated 1 rowsets for step 0 --> Table input  
+2026-06-09 18:32:09.992 - Transformation DimUser -  Allocating rowsets for step 1 --> Select values
+2026-06-09 18:32:09.992 - Transformation DimUser -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:09.992 - Transformation DimUser - Transformation allocated new rowset [Select values.0 - String operations.0]
+2026-06-09 18:32:09.992 - Transformation DimUser -  Allocated 2 rowsets for step 1 --> Select values  
+2026-06-09 18:32:09.992 - Transformation DimUser -  Allocating rowsets for step 2 --> String operations
+2026-06-09 18:32:09.992 - Transformation DimUser -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:09.993 - Transformation DimUser - Transformation allocated new rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:09.993 - Transformation DimUser -  Allocated 3 rowsets for step 2 --> String operations  
+2026-06-09 18:32:09.993 - Transformation DimUser -  Allocating rowsets for step 3 --> Table output
+2026-06-09 18:32:09.993 - Transformation DimUser -  Allocated 3 rowsets for step 3 --> Table output  
+2026-06-09 18:32:09.993 - Transformation DimUser - Allocating Steps & StepData...
+2026-06-09 18:32:09.994 - Transformation DimUser -  Transformation is about to allocate step [Table input] of type [TableInput]
+2026-06-09 18:32:09.999 - Table input.0 - distribution activated
+2026-06-09 18:32:10.000 - Table input.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:10.000 - Table input.0 - Step info: nrinput=0 nroutput=1
+2026-06-09 18:32:10.000 - Table input.0 - output rel. is  1:1
+2026-06-09 18:32:10.000 - Table input.0 - Found output rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:10.000 - Table input.0 - Finished dispatching
+2026-06-09 18:32:10.001 - Transformation DimUser -  Transformation has allocated a new step: [Table input].0
+2026-06-09 18:32:10.001 - Transformation DimUser -  Transformation is about to allocate step [Select values] of type [SelectValues]
+2026-06-09 18:32:10.003 - Select values.0 - distribution activated
+2026-06-09 18:32:10.003 - Select values.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:10.003 - Select values.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:10.004 - Select values.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:10.004 - Select values.0 - input rel is 1:1
+2026-06-09 18:32:10.004 - Select values.0 - Found input rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:10.005 - Select values.0 - output rel. is  1:1
+2026-06-09 18:32:10.005 - Select values.0 - Found output rowset [Select values.0 - String operations.0]
+2026-06-09 18:32:10.005 - Select values.0 - Finished dispatching
+2026-06-09 18:32:10.005 - Transformation DimUser -  Transformation has allocated a new step: [Select values].0
+2026-06-09 18:32:10.005 - Transformation DimUser -  Transformation is about to allocate step [String operations] of type [StringOperations]
+2026-06-09 18:32:10.007 - String operations.0 - distribution activated
+2026-06-09 18:32:10.007 - String operations.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:10.008 - String operations.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:10.008 - String operations.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:10.008 - String operations.0 - input rel is 1:1
+2026-06-09 18:32:10.008 - String operations.0 - Found input rowset [Select values.0 - String operations.0]
+2026-06-09 18:32:10.008 - String operations.0 - output rel. is  1:1
+2026-06-09 18:32:10.008 - String operations.0 - Found output rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:10.009 - String operations.0 - Finished dispatching
+2026-06-09 18:32:10.009 - Transformation DimUser -  Transformation has allocated a new step: [String operations].0
+2026-06-09 18:32:10.009 - Transformation DimUser -  Transformation is about to allocate step [Table output] of type [TableOutput]
+2026-06-09 18:32:10.013 - Table output.0 - distribution activated
+2026-06-09 18:32:10.014 - Table output.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:10.015 - Table output.0 - Step info: nrinput=1 nroutput=0
+2026-06-09 18:32:10.015 - Table output.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:10.016 - Table output.0 - input rel is 1:1
+2026-06-09 18:32:10.016 - Table output.0 - Found input rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:10.016 - Table output.0 - Finished dispatching
+2026-06-09 18:32:10.016 - Transformation DimUser -  Transformation has allocated a new step: [Table output].0
+2026-06-09 18:32:10.017 - Transformation DimUser - This transformation can be replayed with replay date: 2026/06/09 18:32:10
+2026-06-09 18:32:10.017 - Transformation DimUser - Initialising 4 steps...
+2026-06-09 18:32:10.022 - Table input.0 - Released server socket on port 0
+2026-06-09 18:32:10.022 - Select values.0 - Released server socket on port 0
+2026-06-09 18:32:10.022 - Table output.0 - Released server socket on port 0
+2026-06-09 18:32:10.022 - String operations.0 - Released server socket on port 0
+2026-06-09 18:32:10.033 - Projek_Mandat - New database connection defined
+2026-06-09 18:32:10.033 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:10.036 - Table output.0 - Connected to database [proojekmandat_dw] (commit=1000)
+2026-06-09 18:32:10.036 - Transformation DimUser - Step [Table input.0] initialized flawlessly.
+2026-06-09 18:32:10.037 - Transformation DimUser - Step [Select values.0] initialized flawlessly.
+2026-06-09 18:32:10.037 - Transformation DimUser - Step [String operations.0] initialized flawlessly.
+2026-06-09 18:32:10.037 - Transformation DimUser - Step [Table output.0] initialized flawlessly.
+2026-06-09 18:32:10.047 - Select values.0 - Starting to run...
+2026-06-09 18:32:10.047 - String operations.0 - Starting to run...
+2026-06-09 18:32:10.048 - Transformation DimUser - Transformation has allocated 4 threads and 3 rowsets.
+2026-06-09 18:32:10.974 - Table input.0 - Connected to database...
+2026-06-09 18:32:10.976 - Table output.0 - !TableInput.Log.ConnectedToDatabase!
+2026-06-09 18:32:10.976 - Projek_Mandat - Auto commit off
+2026-06-09 18:32:10.976 - Table input.0 - Starting to run...
+2026-06-09 18:32:10.977 - Table input.0 - SQL query : SELECT
+    user_id,
+    nama_lengkap,
+    kota,
+    provinsi,
+    pendidikan_terakhir,
+    jurusan,
+    created_at
+FROM ref_users
+WHERE user_id >
+(
+    SELECT ISNULL(MAX(user_id),0)
+    FROM ProjekMandat_dw.dbo.dim_user
+);
+2026-06-09 18:32:10.978 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:10.978 - Table output.0 - Starting to run...
+2026-06-09 18:32:11.030 - Table input.0 - Finished reading query, closing connection
+2026-06-09 18:32:11.034 - Select values.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.036 - String operations.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.051 - Projek_Mandat - Connection to database closed!
+2026-06-09 18:32:11.051 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:11.052 - Table input.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.052 - Table output.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.063 - JobAutomation - Starting entry [Transformation DimStatus]
+2026-06-09 18:32:11.064 - JobAutomation - exec(2, 0, Transformation DimStatus.0)
+2026-06-09 18:32:11.064 - Transformation DimStatus - Starting job entry
+2026-06-09 18:32:11.064 - Transformation DimStatus - Opening transformation: [file:///C:/Users/hp/Documents/projek_mandat/Pentaho/Load_DimStatus.ktr]
+2026-06-09 18:32:11.162 - Transformation DimStatus - Starting transformation...(file=${Internal.Entry.Current.Directory}/Load_DimStatus.ktr, name=Transformation DimStatus, repinfo=null)
+2026-06-09 18:32:11.163 - Transformation DimStatus - Using run configuration [Pentaho local]
+2026-06-09 18:32:11.163 - Load_DimStatus - Transformation is pre-loaded.
+2026-06-09 18:32:11.163 - Transformation DimStatus - Dispatching started for transformation [Load_DimStatus]
+2026-06-09 18:32:11.164 - Transformation DimStatus - Nr of arguments detected:0 
+2026-06-09 18:32:11.164 - Transformation DimStatus - This is not a replay transformation
+2026-06-09 18:32:11.164 - Transformation DimStatus - I found 4 different steps to launch.
+2026-06-09 18:32:11.164 - Transformation DimStatus - Allocating rowsets...
+2026-06-09 18:32:11.164 - Transformation DimStatus -  Allocating rowsets for step 0 --> String operations
+2026-06-09 18:32:11.164 - Transformation DimStatus -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.164 - Transformation DimStatus - Transformation allocated new rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.165 - Transformation DimStatus -  Allocated 1 rowsets for step 0 --> String operations  
+2026-06-09 18:32:11.165 - Transformation DimStatus -  Allocating rowsets for step 1 --> Table output
+2026-06-09 18:32:11.165 - Transformation DimStatus -  Allocated 1 rowsets for step 1 --> Table output  
+2026-06-09 18:32:11.165 - Transformation DimStatus -  Allocating rowsets for step 2 --> Select values
+2026-06-09 18:32:11.165 - Transformation DimStatus -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.166 - Transformation DimStatus - Transformation allocated new rowset [Select values.0 - String operations.0]
+2026-06-09 18:32:11.166 - Transformation DimStatus -  Allocated 2 rowsets for step 2 --> Select values  
+2026-06-09 18:32:11.166 - Transformation DimStatus -  Allocating rowsets for step 3 --> Table input
+2026-06-09 18:32:11.167 - Transformation DimStatus -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.167 - Transformation DimStatus - Transformation allocated new rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.168 - Transformation DimStatus -  Allocated 3 rowsets for step 3 --> Table input  
+2026-06-09 18:32:11.169 - Transformation DimStatus - Allocating Steps & StepData...
+2026-06-09 18:32:11.171 - Transformation DimStatus -  Transformation is about to allocate step [String operations] of type [StringOperations]
+2026-06-09 18:32:11.171 - String operations.0 - distribution activated
+2026-06-09 18:32:11.171 - String operations.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.172 - String operations.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.172 - String operations.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.173 - String operations.0 - input rel is 1:1
+2026-06-09 18:32:11.173 - String operations.0 - Found input rowset [Select values.0 - String operations.0]
+2026-06-09 18:32:11.173 - String operations.0 - output rel. is  1:1
+2026-06-09 18:32:11.173 - String operations.0 - Found output rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.173 - String operations.0 - Finished dispatching
+2026-06-09 18:32:11.174 - Transformation DimStatus -  Transformation has allocated a new step: [String operations].0
+2026-06-09 18:32:11.174 - Transformation DimStatus -  Transformation is about to allocate step [Table output] of type [TableOutput]
+2026-06-09 18:32:11.174 - Table output.0 - distribution activated
+2026-06-09 18:32:11.175 - Table output.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.175 - Table output.0 - Step info: nrinput=1 nroutput=0
+2026-06-09 18:32:11.175 - Table output.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.175 - Table output.0 - input rel is 1:1
+2026-06-09 18:32:11.175 - Table output.0 - Found input rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.175 - Table output.0 - Finished dispatching
+2026-06-09 18:32:11.176 - Transformation DimStatus -  Transformation has allocated a new step: [Table output].0
+2026-06-09 18:32:11.176 - Transformation DimStatus -  Transformation is about to allocate step [Select values] of type [SelectValues]
+2026-06-09 18:32:11.176 - Select values.0 - distribution activated
+2026-06-09 18:32:11.176 - Select values.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.177 - Select values.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.177 - Select values.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.177 - Select values.0 - input rel is 1:1
+2026-06-09 18:32:11.177 - Select values.0 - Found input rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.177 - Select values.0 - output rel. is  1:1
+2026-06-09 18:32:11.178 - Select values.0 - Found output rowset [Select values.0 - String operations.0]
+2026-06-09 18:32:11.178 - Select values.0 - Finished dispatching
+2026-06-09 18:32:11.178 - Transformation DimStatus -  Transformation has allocated a new step: [Select values].0
+2026-06-09 18:32:11.179 - Transformation DimStatus -  Transformation is about to allocate step [Table input] of type [TableInput]
+2026-06-09 18:32:11.180 - Table input.0 - distribution activated
+2026-06-09 18:32:11.180 - Table input.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.180 - Table input.0 - Step info: nrinput=0 nroutput=1
+2026-06-09 18:32:11.180 - Table input.0 - output rel. is  1:1
+2026-06-09 18:32:11.180 - Table input.0 - Found output rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.180 - Table input.0 - Finished dispatching
+2026-06-09 18:32:11.181 - Transformation DimStatus -  Transformation has allocated a new step: [Table input].0
+2026-06-09 18:32:11.181 - Transformation DimStatus - This transformation can be replayed with replay date: 2026/06/09 18:32:11
+2026-06-09 18:32:11.181 - Transformation DimStatus - Initialising 4 steps...
+2026-06-09 18:32:11.182 - Table output.0 - Released server socket on port 0
+2026-06-09 18:32:11.182 - Select values.0 - Released server socket on port 0
+2026-06-09 18:32:11.182 - Table input.0 - Released server socket on port 0
+2026-06-09 18:32:11.182 - String operations.0 - Released server socket on port 0
+2026-06-09 18:32:11.183 - Projek_Mandat - New database connection defined
+2026-06-09 18:32:11.183 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:11.183 - Table output.0 - Connected to database [proojekmandat_dw] (commit=1000)
+2026-06-09 18:32:11.184 - Transformation DimStatus - Step [String operations.0] initialized flawlessly.
+2026-06-09 18:32:11.184 - Transformation DimStatus - Step [Table output.0] initialized flawlessly.
+2026-06-09 18:32:11.184 - Transformation DimStatus - Step [Select values.0] initialized flawlessly.
+2026-06-09 18:32:11.184 - Transformation DimStatus - Step [Table input.0] initialized flawlessly.
+2026-06-09 18:32:11.186 - String operations.0 - Starting to run...
+2026-06-09 18:32:11.186 - Transformation DimStatus - Transformation has allocated 4 threads and 3 rowsets.
+2026-06-09 18:32:11.187 - Select values.0 - Starting to run...
+2026-06-09 18:32:11.417 - Table output.0 - !TableInput.Log.ConnectedToDatabase!
+2026-06-09 18:32:11.418 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:11.418 - Table output.0 - Starting to run...
+2026-06-09 18:32:11.421 - Table input.0 - Connected to database...
+2026-06-09 18:32:11.423 - Projek_Mandat - Auto commit off
+2026-06-09 18:32:11.423 - Table input.0 - Starting to run...
+2026-06-09 18:32:11.423 - Table input.0 - SQL query : SELECT
+    m.status_id,
+    m.nama_status,
+    m.deskripsi
+FROM master_status_lamaran m
+WHERE NOT EXISTS
+(
+    SELECT 1
+    FROM ProjekMandat_dw.dbo.dim_status d
+    WHERE d.status_id = m.status_id
+);
+2026-06-09 18:32:11.425 - Table input.0 - Finished reading query, closing connection
+2026-06-09 18:32:11.427 - Projek_Mandat - Connection to database closed!
+2026-06-09 18:32:11.428 - Table input.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.430 - Select values.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.434 - String operations.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.441 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:11.441 - Table output.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.445 - JobAutomation - Starting entry [Transformation Dim_Perusahaan]
+2026-06-09 18:32:11.446 - JobAutomation - exec(3, 0, Transformation Dim_Perusahaan.0)
+2026-06-09 18:32:11.446 - Transformation Dim_Perusahaan - Starting job entry
+2026-06-09 18:32:11.446 - Transformation Dim_Perusahaan - Opening transformation: [file:///C:/Users/hp/Documents/projek_mandat/Pentaho/Load_DimPerusahaan.ktr]
+2026-06-09 18:32:11.475 - Transformation Dim_Perusahaan - Starting transformation...(file=${Internal.Entry.Current.Directory}/Load_DimPerusahaan.ktr, name=Transformation Dim_Perusahaan, repinfo=null)
+2026-06-09 18:32:11.476 - Transformation Dim_Perusahaan - Using run configuration [Pentaho local]
+2026-06-09 18:32:11.476 - Load_DimPerusahaan - Transformation is pre-loaded.
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan - Dispatching started for transformation [Load_DimPerusahaan]
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan - Nr of arguments detected:0 
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan - This is not a replay transformation
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan - I found 6 different steps to launch.
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan - Allocating rowsets...
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan -  Allocating rowsets for step 0 --> String operations
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.477 - Transformation Dim_Perusahaan - Transformation allocated new rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocated 1 rowsets for step 0 --> String operations  
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocating rowsets for step 1 --> Table output
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocated 1 rowsets for step 1 --> Table output  
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocating rowsets for step 2 --> Table input
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan - Transformation allocated new rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocated 2 rowsets for step 2 --> Table input  
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocating rowsets for step 3 --> Select values
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan - Transformation allocated new rowset [Select values.0 - Value mapper.0]
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocated 3 rowsets for step 3 --> Select values  
+2026-06-09 18:32:11.478 - Transformation Dim_Perusahaan -  Allocating rowsets for step 4 --> Value mapper
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan - Transformation allocated new rowset [Value mapper.0 - Select values 2.0]
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan -  Allocated 4 rowsets for step 4 --> Value mapper  
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan -  Allocating rowsets for step 5 --> Select values 2
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan - Transformation allocated new rowset [Select values 2.0 - String operations.0]
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan -  Allocated 5 rowsets for step 5 --> Select values 2  
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan - Allocating Steps & StepData...
+2026-06-09 18:32:11.479 - Transformation Dim_Perusahaan -  Transformation is about to allocate step [String operations] of type [StringOperations]
+2026-06-09 18:32:11.479 - String operations.0 - distribution activated
+2026-06-09 18:32:11.479 - String operations.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.480 - String operations.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.480 - String operations.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.480 - String operations.0 - input rel is 1:1
+2026-06-09 18:32:11.480 - String operations.0 - Found input rowset [Select values 2.0 - String operations.0]
+2026-06-09 18:32:11.480 - String operations.0 - output rel. is  1:1
+2026-06-09 18:32:11.480 - String operations.0 - Found output rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.481 - String operations.0 - Finished dispatching
+2026-06-09 18:32:11.481 - Transformation Dim_Perusahaan -  Transformation has allocated a new step: [String operations].0
+2026-06-09 18:32:11.481 - Transformation Dim_Perusahaan -  Transformation is about to allocate step [Table output] of type [TableOutput]
+2026-06-09 18:32:11.481 - Table output.0 - distribution activated
+2026-06-09 18:32:11.481 - Table output.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.481 - Table output.0 - Step info: nrinput=1 nroutput=0
+2026-06-09 18:32:11.481 - Table output.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.482 - Table output.0 - input rel is 1:1
+2026-06-09 18:32:11.482 - Table output.0 - Found input rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.482 - Table output.0 - Finished dispatching
+2026-06-09 18:32:11.482 - Transformation Dim_Perusahaan -  Transformation has allocated a new step: [Table output].0
+2026-06-09 18:32:11.482 - Transformation Dim_Perusahaan -  Transformation is about to allocate step [Table input] of type [TableInput]
+2026-06-09 18:32:11.482 - Table input.0 - distribution activated
+2026-06-09 18:32:11.482 - Table input.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.482 - Table input.0 - Step info: nrinput=0 nroutput=1
+2026-06-09 18:32:11.482 - Table input.0 - output rel. is  1:1
+2026-06-09 18:32:11.482 - Table input.0 - Found output rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.483 - Table input.0 - Finished dispatching
+2026-06-09 18:32:11.483 - Transformation Dim_Perusahaan -  Transformation has allocated a new step: [Table input].0
+2026-06-09 18:32:11.483 - Transformation Dim_Perusahaan -  Transformation is about to allocate step [Select values] of type [SelectValues]
+2026-06-09 18:32:11.483 - Select values.0 - distribution activated
+2026-06-09 18:32:11.483 - Select values.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.483 - Select values.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.483 - Select values.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.484 - Select values.0 - input rel is 1:1
+2026-06-09 18:32:11.484 - Select values.0 - Found input rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.484 - Select values.0 - output rel. is  1:1
+2026-06-09 18:32:11.484 - Select values.0 - Found output rowset [Select values.0 - Value mapper.0]
+2026-06-09 18:32:11.484 - Select values.0 - Finished dispatching
+2026-06-09 18:32:11.484 - Transformation Dim_Perusahaan -  Transformation has allocated a new step: [Select values].0
+2026-06-09 18:32:11.484 - Transformation Dim_Perusahaan -  Transformation is about to allocate step [Value mapper] of type [ValueMapper]
+2026-06-09 18:32:11.486 - Value mapper.0 - distribution activated
+2026-06-09 18:32:11.487 - Value mapper.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.487 - Value mapper.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.487 - Value mapper.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.487 - Value mapper.0 - input rel is 1:1
+2026-06-09 18:32:11.487 - Value mapper.0 - Found input rowset [Select values.0 - Value mapper.0]
+2026-06-09 18:32:11.488 - Value mapper.0 - output rel. is  1:1
+2026-06-09 18:32:11.488 - Value mapper.0 - Found output rowset [Value mapper.0 - Select values 2.0]
+2026-06-09 18:32:11.488 - Value mapper.0 - Finished dispatching
+2026-06-09 18:32:11.488 - Transformation Dim_Perusahaan -  Transformation has allocated a new step: [Value mapper].0
+2026-06-09 18:32:11.488 - Transformation Dim_Perusahaan -  Transformation is about to allocate step [Select values 2] of type [SelectValues]
+2026-06-09 18:32:11.488 - Select values 2.0 - distribution activated
+2026-06-09 18:32:11.488 - Select values 2.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.488 - Select values 2.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.489 - Select values 2.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.489 - Select values 2.0 - input rel is 1:1
+2026-06-09 18:32:11.489 - Select values 2.0 - Found input rowset [Value mapper.0 - Select values 2.0]
+2026-06-09 18:32:11.489 - Select values 2.0 - output rel. is  1:1
+2026-06-09 18:32:11.489 - Select values 2.0 - Found output rowset [Select values 2.0 - String operations.0]
+2026-06-09 18:32:11.489 - Select values 2.0 - Finished dispatching
+2026-06-09 18:32:11.489 - Transformation Dim_Perusahaan -  Transformation has allocated a new step: [Select values 2].0
+2026-06-09 18:32:11.489 - Transformation Dim_Perusahaan - This transformation can be replayed with replay date: 2026/06/09 18:32:11
+2026-06-09 18:32:11.490 - Transformation Dim_Perusahaan - Initialising 6 steps...
+2026-06-09 18:32:11.491 - Table output.0 - Released server socket on port 0
+2026-06-09 18:32:11.491 - Select values.0 - Released server socket on port 0
+2026-06-09 18:32:11.491 - String operations.0 - Released server socket on port 0
+2026-06-09 18:32:11.491 - Value mapper.0 - Released server socket on port 0
+2026-06-09 18:32:11.491 - Table input.0 - Released server socket on port 0
+2026-06-09 18:32:11.491 - Select values 2.0 - Released server socket on port 0
+2026-06-09 18:32:11.492 - Projek_Mandat - New database connection defined
+2026-06-09 18:32:11.492 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:11.492 - Table output.0 - Connected to database [proojekmandat_dw] (commit=1000)
+2026-06-09 18:32:11.492 - Transformation Dim_Perusahaan - Step [String operations.0] initialized flawlessly.
+2026-06-09 18:32:11.492 - Transformation Dim_Perusahaan - Step [Table output.0] initialized flawlessly.
+2026-06-09 18:32:11.492 - Transformation Dim_Perusahaan - Step [Table input.0] initialized flawlessly.
+2026-06-09 18:32:11.492 - Transformation Dim_Perusahaan - Step [Select values.0] initialized flawlessly.
+2026-06-09 18:32:11.492 - Transformation Dim_Perusahaan - Step [Value mapper.0] initialized flawlessly.
+2026-06-09 18:32:11.492 - Transformation Dim_Perusahaan - Step [Select values 2.0] initialized flawlessly.
+2026-06-09 18:32:11.493 - String operations.0 - Starting to run...
+2026-06-09 18:32:11.494 - Transformation Dim_Perusahaan - Transformation has allocated 6 threads and 5 rowsets.
+2026-06-09 18:32:11.494 - Select values.0 - Starting to run...
+2026-06-09 18:32:11.494 - Select values 2.0 - Starting to run...
+2026-06-09 18:32:11.494 - Value mapper.0 - Starting to run...
+2026-06-09 18:32:11.695 - Table input.0 - Connected to database...
+2026-06-09 18:32:11.696 - Projek_Mandat - Auto commit off
+2026-06-09 18:32:11.697 - Table input.0 - Starting to run...
+2026-06-09 18:32:11.697 - Table input.0 - SQL query : SELECT
+    r.perusahaan_id,
+    r.nama_perusahaan,
+    r.industri,
+    r.kota,
+    r.provinsi,
+    r.ukuran_perusahaan,
+    r.created_at
+FROM ref_perusahaan r
+WHERE r.is_active = 1
+AND NOT EXISTS
+(
+    SELECT 1
+    FROM ProjekMandat_dw.dbo.dim_perusahaan d
+    WHERE d.perusahaan_id = r.perusahaan_id
+);
+2026-06-09 18:32:11.698 - Table input.0 - Finished reading query, closing connection
+2026-06-09 18:32:11.702 - Select values.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.702 - Projek_Mandat - Connection to database closed!
+2026-06-09 18:32:11.702 - Table input.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.703 - Table output.0 - !TableInput.Log.ConnectedToDatabase!
+2026-06-09 18:32:11.705 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:11.705 - Value mapper.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.705 - Table output.0 - Starting to run...
+2026-06-09 18:32:11.707 - Select values 2.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.709 - String operations.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.713 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:11.713 - Table output.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.715 - JobAutomation - Starting entry [Transformation DimLowongan]
+2026-06-09 18:32:11.716 - JobAutomation - exec(4, 0, Transformation DimLowongan.0)
+2026-06-09 18:32:11.716 - Transformation DimLowongan - Starting job entry
+2026-06-09 18:32:11.716 - Transformation DimLowongan - Opening transformation: [file:///C:/Users/hp/Documents/projek_mandat/Pentaho/Load_DimLowongan.ktr]
+2026-06-09 18:32:11.739 - Transformation DimLowongan - Starting transformation...(file=${Internal.Entry.Current.Directory}/Load_DimLowongan.ktr, name=Transformation DimLowongan, repinfo=null)
+2026-06-09 18:32:11.740 - Transformation DimLowongan - Using run configuration [Pentaho local]
+2026-06-09 18:32:11.740 - Load_DimLowongan - Transformation is pre-loaded.
+2026-06-09 18:32:11.740 - Transformation DimLowongan - Dispatching started for transformation [Load_DimLowongan]
+2026-06-09 18:32:11.740 - Transformation DimLowongan - Nr of arguments detected:0 
+2026-06-09 18:32:11.740 - Transformation DimLowongan - This is not a replay transformation
+2026-06-09 18:32:11.740 - Transformation DimLowongan - I found 6 different steps to launch.
+2026-06-09 18:32:11.741 - Transformation DimLowongan - Allocating rowsets...
+2026-06-09 18:32:11.741 - Transformation DimLowongan -  Allocating rowsets for step 0 --> String operations
+2026-06-09 18:32:11.741 - Transformation DimLowongan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.741 - Transformation DimLowongan - Transformation allocated new rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.741 - Transformation DimLowongan -  Allocated 1 rowsets for step 0 --> String operations  
+2026-06-09 18:32:11.741 - Transformation DimLowongan -  Allocating rowsets for step 1 --> Table output
+2026-06-09 18:32:11.741 - Transformation DimLowongan -  Allocated 1 rowsets for step 1 --> Table output  
+2026-06-09 18:32:11.741 - Transformation DimLowongan -  Allocating rowsets for step 2 --> Select values
+2026-06-09 18:32:11.741 - Transformation DimLowongan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.741 - Transformation DimLowongan - Transformation allocated new rowset [Select values.0 - Value mapper.0]
+2026-06-09 18:32:11.741 - Transformation DimLowongan -  Allocated 2 rowsets for step 2 --> Select values  
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Allocating rowsets for step 3 --> Value mapper
+2026-06-09 18:32:11.742 - Transformation DimLowongan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.742 - Transformation DimLowongan - Transformation allocated new rowset [Value mapper.0 - Select values 2.0]
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Allocated 3 rowsets for step 3 --> Value mapper  
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Allocating rowsets for step 4 --> Table input
+2026-06-09 18:32:11.742 - Transformation DimLowongan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.742 - Transformation DimLowongan - Transformation allocated new rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Allocated 4 rowsets for step 4 --> Table input  
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Allocating rowsets for step 5 --> Select values 2
+2026-06-09 18:32:11.742 - Transformation DimLowongan -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:11.742 - Transformation DimLowongan - Transformation allocated new rowset [Select values 2.0 - String operations.0]
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Allocated 5 rowsets for step 5 --> Select values 2  
+2026-06-09 18:32:11.742 - Transformation DimLowongan - Allocating Steps & StepData...
+2026-06-09 18:32:11.742 - Transformation DimLowongan -  Transformation is about to allocate step [String operations] of type [StringOperations]
+2026-06-09 18:32:11.743 - String operations.0 - distribution activated
+2026-06-09 18:32:11.743 - String operations.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.743 - String operations.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.743 - String operations.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.743 - String operations.0 - input rel is 1:1
+2026-06-09 18:32:11.743 - String operations.0 - Found input rowset [Select values 2.0 - String operations.0]
+2026-06-09 18:32:11.743 - String operations.0 - output rel. is  1:1
+2026-06-09 18:32:11.743 - String operations.0 - Found output rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.743 - String operations.0 - Finished dispatching
+2026-06-09 18:32:11.743 - Transformation DimLowongan -  Transformation has allocated a new step: [String operations].0
+2026-06-09 18:32:11.743 - Transformation DimLowongan -  Transformation is about to allocate step [Table output] of type [TableOutput]
+2026-06-09 18:32:11.744 - Table output.0 - distribution activated
+2026-06-09 18:32:11.744 - Table output.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.744 - Table output.0 - Step info: nrinput=1 nroutput=0
+2026-06-09 18:32:11.744 - Table output.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.744 - Table output.0 - input rel is 1:1
+2026-06-09 18:32:11.744 - Table output.0 - Found input rowset [String operations.0 - Table output.0]
+2026-06-09 18:32:11.744 - Table output.0 - Finished dispatching
+2026-06-09 18:32:11.744 - Transformation DimLowongan -  Transformation has allocated a new step: [Table output].0
+2026-06-09 18:32:11.744 - Transformation DimLowongan -  Transformation is about to allocate step [Select values] of type [SelectValues]
+2026-06-09 18:32:11.744 - Select values.0 - distribution activated
+2026-06-09 18:32:11.744 - Select values.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.745 - Select values.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.745 - Select values.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.745 - Select values.0 - input rel is 1:1
+2026-06-09 18:32:11.745 - Select values.0 - Found input rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.745 - Select values.0 - output rel. is  1:1
+2026-06-09 18:32:11.745 - Select values.0 - Found output rowset [Select values.0 - Value mapper.0]
+2026-06-09 18:32:11.745 - Select values.0 - Finished dispatching
+2026-06-09 18:32:11.745 - Transformation DimLowongan -  Transformation has allocated a new step: [Select values].0
+2026-06-09 18:32:11.745 - Transformation DimLowongan -  Transformation is about to allocate step [Value mapper] of type [ValueMapper]
+2026-06-09 18:32:11.745 - Value mapper.0 - distribution activated
+2026-06-09 18:32:11.745 - Value mapper.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.745 - Value mapper.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.746 - Value mapper.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.746 - Value mapper.0 - input rel is 1:1
+2026-06-09 18:32:11.746 - Value mapper.0 - Found input rowset [Select values.0 - Value mapper.0]
+2026-06-09 18:32:11.746 - Value mapper.0 - output rel. is  1:1
+2026-06-09 18:32:11.746 - Value mapper.0 - Found output rowset [Value mapper.0 - Select values 2.0]
+2026-06-09 18:32:11.746 - Value mapper.0 - Finished dispatching
+2026-06-09 18:32:11.746 - Transformation DimLowongan -  Transformation has allocated a new step: [Value mapper].0
+2026-06-09 18:32:11.746 - Transformation DimLowongan -  Transformation is about to allocate step [Table input] of type [TableInput]
+2026-06-09 18:32:11.747 - Table input.0 - distribution activated
+2026-06-09 18:32:11.747 - Table input.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.747 - Table input.0 - Step info: nrinput=0 nroutput=1
+2026-06-09 18:32:11.747 - Table input.0 - output rel. is  1:1
+2026-06-09 18:32:11.747 - Table input.0 - Found output rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:11.747 - Table input.0 - Finished dispatching
+2026-06-09 18:32:11.747 - Transformation DimLowongan -  Transformation has allocated a new step: [Table input].0
+2026-06-09 18:32:11.748 - Transformation DimLowongan -  Transformation is about to allocate step [Select values 2] of type [SelectValues]
+2026-06-09 18:32:11.748 - Select values 2.0 - distribution activated
+2026-06-09 18:32:11.748 - Select values 2.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:11.748 - Select values 2.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:11.748 - Select values 2.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:11.748 - Select values 2.0 - input rel is 1:1
+2026-06-09 18:32:11.748 - Select values 2.0 - Found input rowset [Value mapper.0 - Select values 2.0]
+2026-06-09 18:32:11.748 - Select values 2.0 - output rel. is  1:1
+2026-06-09 18:32:11.748 - Select values 2.0 - Found output rowset [Select values 2.0 - String operations.0]
+2026-06-09 18:32:11.748 - Select values 2.0 - Finished dispatching
+2026-06-09 18:32:11.749 - Transformation DimLowongan -  Transformation has allocated a new step: [Select values 2].0
+2026-06-09 18:32:11.749 - Transformation DimLowongan - This transformation can be replayed with replay date: 2026/06/09 18:32:11
+2026-06-09 18:32:11.749 - Transformation DimLowongan - Initialising 6 steps...
+2026-06-09 18:32:11.750 - Select values 2.0 - Released server socket on port 0
+2026-06-09 18:32:11.750 - Select values.0 - Released server socket on port 0
+2026-06-09 18:32:11.750 - Table input.0 - Released server socket on port 0
+2026-06-09 18:32:11.750 - String operations.0 - Released server socket on port 0
+2026-06-09 18:32:11.750 - Value mapper.0 - Released server socket on port 0
+2026-06-09 18:32:11.750 - Table output.0 - Released server socket on port 0
+2026-06-09 18:32:11.751 - Projek_Mandat - New database connection defined
+2026-06-09 18:32:11.751 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:11.751 - Table output.0 - Connected to database [proojekmandat_dw] (commit=1000)
+2026-06-09 18:32:11.751 - Transformation DimLowongan - Step [String operations.0] initialized flawlessly.
+2026-06-09 18:32:11.751 - Transformation DimLowongan - Step [Table output.0] initialized flawlessly.
+2026-06-09 18:32:11.752 - Transformation DimLowongan - Step [Select values.0] initialized flawlessly.
+2026-06-09 18:32:11.752 - Transformation DimLowongan - Step [Value mapper.0] initialized flawlessly.
+2026-06-09 18:32:11.752 - Transformation DimLowongan - Step [Table input.0] initialized flawlessly.
+2026-06-09 18:32:11.752 - Transformation DimLowongan - Step [Select values 2.0] initialized flawlessly.
+2026-06-09 18:32:11.753 - Transformation DimLowongan - Transformation has allocated 6 threads and 5 rowsets.
+2026-06-09 18:32:11.753 - Select values.0 - Starting to run...
+2026-06-09 18:32:11.753 - String operations.0 - Starting to run...
+2026-06-09 18:32:11.753 - Value mapper.0 - Starting to run...
+2026-06-09 18:32:11.753 - Select values 2.0 - Starting to run...
+2026-06-09 18:32:11.961 - Table output.0 - !TableInput.Log.ConnectedToDatabase!
+2026-06-09 18:32:11.962 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:11.963 - Table output.0 - Starting to run...
+2026-06-09 18:32:11.965 - Table input.0 - Connected to database...
+2026-06-09 18:32:11.966 - Projek_Mandat - Auto commit off
+2026-06-09 18:32:11.966 - Table input.0 - Starting to run...
+2026-06-09 18:32:11.966 - Table input.0 - SQL query : SELECT
+    lowongan_id,
+    judul_pekerjaan,
+    lokasi,
+    gaji_min,
+    gaji_max,
+    tipe_pekerjaan_id,
+    status_validasi,
+    tanggal_buka,
+    tanggal_tutup,
+    created_at
+FROM ref_lowongan_kerja
+WHERE lowongan_id >
+(
+    SELECT ISNULL(MAX(lowongan_id),0)
+    FROM ProjekMandat_dw.dbo.dim_lowongan
+);
+2026-06-09 18:32:11.968 - Table input.0 - Finished reading query, closing connection
+2026-06-09 18:32:11.970 - Projek_Mandat - Connection to database closed!
+2026-06-09 18:32:11.971 - Table input.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.971 - Select values.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.974 - Value mapper.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.977 - Select values 2.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.981 - String operations.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.988 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:11.988 - Table output.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:11.990 - JobAutomation - Starting entry [Transformation DimWaktu]
+2026-06-09 18:32:11.991 - JobAutomation - exec(5, 0, Transformation DimWaktu.0)
+2026-06-09 18:32:11.991 - Transformation DimWaktu - Starting job entry
+2026-06-09 18:32:11.992 - Transformation DimWaktu - Opening transformation: [file:///C:/Users/hp/Documents/projek_mandat/Pentaho/Load_DimWaktu.ktr]
+2026-06-09 18:32:12.038 - Transformation DimWaktu - Starting transformation...(file=${Internal.Entry.Current.Directory}/Load_DimWaktu.ktr, name=Transformation DimWaktu, repinfo=null)
+2026-06-09 18:32:12.038 - Transformation DimWaktu - Using run configuration [Pentaho local]
+2026-06-09 18:32:12.039 - Load_DimWaktu - Transformation is pre-loaded.
+2026-06-09 18:32:12.039 - Transformation DimWaktu - Dispatching started for transformation [Load_DimWaktu]
+2026-06-09 18:32:12.039 - Transformation DimWaktu - Nr of arguments detected:0 
+2026-06-09 18:32:12.039 - Transformation DimWaktu - This is not a replay transformation
+2026-06-09 18:32:12.039 - Transformation DimWaktu - I found 5 different steps to launch.
+2026-06-09 18:32:12.040 - Transformation DimWaktu - Allocating rowsets...
+2026-06-09 18:32:12.040 - Transformation DimWaktu -  Allocating rowsets for step 0 --> Table input
+2026-06-09 18:32:12.040 - Transformation DimWaktu -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:12.040 - Transformation DimWaktu - Transformation allocated new rowset [Table input.0 - Calculator.0]
+2026-06-09 18:32:12.040 - Transformation DimWaktu -  Allocated 1 rowsets for step 0 --> Table input  
+2026-06-09 18:32:12.040 - Transformation DimWaktu -  Allocating rowsets for step 1 --> Calculator
+2026-06-09 18:32:12.040 - Transformation DimWaktu -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:12.040 - Transformation DimWaktu - Transformation allocated new rowset [Calculator.0 - Modified JavaScript value.0]
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocated 2 rowsets for step 1 --> Calculator  
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocating rowsets for step 2 --> Modified JavaScript value
+2026-06-09 18:32:12.041 - Transformation DimWaktu -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:12.041 - Transformation DimWaktu - Transformation allocated new rowset [Modified JavaScript value.0 - Select values.0]
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocated 3 rowsets for step 2 --> Modified JavaScript value  
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocating rowsets for step 3 --> Select values
+2026-06-09 18:32:12.041 - Transformation DimWaktu -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:12.041 - Transformation DimWaktu - Transformation allocated new rowset [Select values.0 - Table output.0]
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocated 4 rowsets for step 3 --> Select values  
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocating rowsets for step 4 --> Table output
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Allocated 4 rowsets for step 4 --> Table output  
+2026-06-09 18:32:12.041 - Transformation DimWaktu - Allocating Steps & StepData...
+2026-06-09 18:32:12.041 - Transformation DimWaktu -  Transformation is about to allocate step [Table input] of type [TableInput]
+2026-06-09 18:32:12.041 - Table input.0 - distribution activated
+2026-06-09 18:32:12.041 - Table input.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.042 - Table input.0 - Step info: nrinput=0 nroutput=1
+2026-06-09 18:32:12.042 - Table input.0 - output rel. is  1:1
+2026-06-09 18:32:12.042 - Table input.0 - Found output rowset [Table input.0 - Calculator.0]
+2026-06-09 18:32:12.042 - Table input.0 - Finished dispatching
+2026-06-09 18:32:12.042 - Transformation DimWaktu -  Transformation has allocated a new step: [Table input].0
+2026-06-09 18:32:12.042 - Transformation DimWaktu -  Transformation is about to allocate step [Calculator] of type [Calculator]
+2026-06-09 18:32:12.045 - Calculator.0 - distribution activated
+2026-06-09 18:32:12.046 - Calculator.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.046 - Calculator.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:12.046 - Calculator.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:12.047 - Calculator.0 - input rel is 1:1
+2026-06-09 18:32:12.047 - Calculator.0 - Found input rowset [Table input.0 - Calculator.0]
+2026-06-09 18:32:12.047 - Calculator.0 - output rel. is  1:1
+2026-06-09 18:32:12.047 - Calculator.0 - Found output rowset [Calculator.0 - Modified JavaScript value.0]
+2026-06-09 18:32:12.047 - Calculator.0 - Finished dispatching
+2026-06-09 18:32:12.048 - Transformation DimWaktu -  Transformation has allocated a new step: [Calculator].0
+2026-06-09 18:32:12.048 - Transformation DimWaktu -  Transformation is about to allocate step [Modified JavaScript value] of type [ScriptValueMod]
+2026-06-09 18:32:12.050 - Modified JavaScript value.0 - distribution activated
+2026-06-09 18:32:12.050 - Modified JavaScript value.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.050 - Modified JavaScript value.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:12.050 - Modified JavaScript value.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:12.050 - Modified JavaScript value.0 - input rel is 1:1
+2026-06-09 18:32:12.051 - Modified JavaScript value.0 - Found input rowset [Calculator.0 - Modified JavaScript value.0]
+2026-06-09 18:32:12.051 - Modified JavaScript value.0 - output rel. is  1:1
+2026-06-09 18:32:12.051 - Modified JavaScript value.0 - Found output rowset [Modified JavaScript value.0 - Select values.0]
+2026-06-09 18:32:12.051 - Modified JavaScript value.0 - Finished dispatching
+2026-06-09 18:32:12.051 - Transformation DimWaktu -  Transformation has allocated a new step: [Modified JavaScript value].0
+2026-06-09 18:32:12.051 - Transformation DimWaktu -  Transformation is about to allocate step [Select values] of type [SelectValues]
+2026-06-09 18:32:12.051 - Select values.0 - distribution activated
+2026-06-09 18:32:12.051 - Select values.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.051 - Select values.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:12.051 - Select values.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:12.051 - Select values.0 - input rel is 1:1
+2026-06-09 18:32:12.052 - Select values.0 - Found input rowset [Modified JavaScript value.0 - Select values.0]
+2026-06-09 18:32:12.052 - Select values.0 - output rel. is  1:1
+2026-06-09 18:32:12.052 - Select values.0 - Found output rowset [Select values.0 - Table output.0]
+2026-06-09 18:32:12.052 - Select values.0 - Finished dispatching
+2026-06-09 18:32:12.053 - Transformation DimWaktu -  Transformation has allocated a new step: [Select values].0
+2026-06-09 18:32:12.053 - Transformation DimWaktu -  Transformation is about to allocate step [Table output] of type [TableOutput]
+2026-06-09 18:32:12.053 - Table output.0 - distribution activated
+2026-06-09 18:32:12.053 - Table output.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.054 - Table output.0 - Step info: nrinput=1 nroutput=0
+2026-06-09 18:32:12.054 - Table output.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:12.054 - Table output.0 - input rel is 1:1
+2026-06-09 18:32:12.054 - Table output.0 - Found input rowset [Select values.0 - Table output.0]
+2026-06-09 18:32:12.054 - Table output.0 - Finished dispatching
+2026-06-09 18:32:12.054 - Transformation DimWaktu -  Transformation has allocated a new step: [Table output].0
+2026-06-09 18:32:12.055 - Transformation DimWaktu - This transformation can be replayed with replay date: 2026/06/09 18:32:12
+2026-06-09 18:32:12.055 - Transformation DimWaktu - Initialising 5 steps...
+2026-06-09 18:32:12.055 - Table input.0 - Released server socket on port 0
+2026-06-09 18:32:12.055 - Calculator.0 - Released server socket on port 0
+2026-06-09 18:32:12.055 - Modified JavaScript value.0 - Released server socket on port 0
+2026-06-09 18:32:12.055 - Select values.0 - Released server socket on port 0
+2026-06-09 18:32:12.056 - Table output.0 - Released server socket on port 0
+2026-06-09 18:32:12.056 - Projek_Mandat - New database connection defined
+2026-06-09 18:32:12.056 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:12.056 - Table output.0 - Connected to database [proojekmandat_dw] (commit=1000)
+2026-06-09 18:32:12.056 - Transformation DimWaktu - Step [Table input.0] initialized flawlessly.
+2026-06-09 18:32:12.056 - Transformation DimWaktu - Step [Calculator.0] initialized flawlessly.
+2026-06-09 18:32:12.056 - Transformation DimWaktu - Step [Modified JavaScript value.0] initialized flawlessly.
+2026-06-09 18:32:12.056 - Transformation DimWaktu - Step [Select values.0] initialized flawlessly.
+2026-06-09 18:32:12.057 - Transformation DimWaktu - Step [Table output.0] initialized flawlessly.
+2026-06-09 18:32:12.058 - Calculator.0 - Starting to run...
+2026-06-09 18:32:12.058 - Modified JavaScript value.0 - Starting to run...
+2026-06-09 18:32:12.058 - Transformation DimWaktu - Transformation has allocated 5 threads and 4 rowsets.
+2026-06-09 18:32:12.058 - Select values.0 - Starting to run...
+2026-06-09 18:32:12.267 - Table input.0 - Connected to database...
+2026-06-09 18:32:12.267 - Projek_Mandat - Auto commit off
+2026-06-09 18:32:12.268 - Table input.0 - Starting to run...
+2026-06-09 18:32:12.268 - Table input.0 - SQL query : SELECT DISTINCT
+    CAST(tanggal_lamar AS DATE) AS tanggal
+FROM trx_lamaran t
+WHERE tanggal_lamar IS NOT NULL
+AND NOT EXISTS
+(
+    SELECT 1
+    FROM ProjekMandat_dw.dbo.dim_waktu d
+    WHERE d.tanggal = CAST(t.tanggal_lamar AS DATE)
+)
+ORDER BY CAST(tanggal_lamar AS DATE);
+2026-06-09 18:32:12.269 - Table output.0 - !TableInput.Log.ConnectedToDatabase!
+2026-06-09 18:32:12.271 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:12.271 - Table output.0 - Starting to run...
+2026-06-09 18:32:12.514 - Table input.0 - Finished reading query, closing connection
+2026-06-09 18:32:12.516 - Projek_Mandat - Connection to database closed!
+2026-06-09 18:32:12.516 - Table input.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:12.517 - Calculator.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:12.518 - Modified JavaScript value.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:12.522 - Select values.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:12.529 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:12.530 - Table output.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:12.531 - JobAutomation - Starting entry [Transformation FactTableIncremental]
+2026-06-09 18:32:12.531 - JobAutomation - exec(6, 0, Transformation FactTableIncremental.0)
+2026-06-09 18:32:12.532 - Transformation FactTableIncremental - Starting job entry
+2026-06-09 18:32:12.532 - Transformation FactTableIncremental - Opening transformation: [file:///C:/Users/hp/Documents/projek_mandat/Pentaho/Load_FactTable.ktr]
+2026-06-09 18:32:12.550 - Transformation FactTableIncremental - Starting transformation...(file=${Internal.Entry.Current.Directory}/Load_FactTable.ktr, name=Transformation FactTableIncremental, repinfo=null)
+2026-06-09 18:32:12.550 - Transformation FactTableIncremental - Using run configuration [Pentaho local]
+2026-06-09 18:32:12.550 - Load_FactTable - Transformation is pre-loaded.
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - Dispatching started for transformation [Load_FactTable]
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - Nr of arguments detected:0 
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - This is not a replay transformation
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - I found 3 different steps to launch.
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - Allocating rowsets...
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Allocating rowsets for step 0 --> Select values
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - Transformation allocated new rowset [Select values.0 - Table output.0]
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Allocated 1 rowsets for step 0 --> Select values  
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Allocating rowsets for step 1 --> Table output
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Allocated 1 rowsets for step 1 --> Table output  
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Allocating rowsets for step 2 --> Table input
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -   prevcopies = 1, nextcopies=1
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - Transformation allocated new rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Allocated 2 rowsets for step 2 --> Table input  
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental - Allocating Steps & StepData...
+2026-06-09 18:32:12.551 - Transformation FactTableIncremental -  Transformation is about to allocate step [Select values] of type [SelectValues]
+2026-06-09 18:32:12.551 - Select values.0 - distribution activated
+2026-06-09 18:32:12.552 - Select values.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.552 - Select values.0 - Step info: nrinput=1 nroutput=1
+2026-06-09 18:32:12.552 - Select values.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:12.552 - Select values.0 - input rel is 1:1
+2026-06-09 18:32:12.552 - Select values.0 - Found input rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:12.552 - Select values.0 - output rel. is  1:1
+2026-06-09 18:32:12.552 - Select values.0 - Found output rowset [Select values.0 - Table output.0]
+2026-06-09 18:32:12.552 - Select values.0 - Finished dispatching
+2026-06-09 18:32:12.552 - Transformation FactTableIncremental -  Transformation has allocated a new step: [Select values].0
+2026-06-09 18:32:12.552 - Transformation FactTableIncremental -  Transformation is about to allocate step [Table output] of type [TableOutput]
+2026-06-09 18:32:12.552 - Table output.0 - distribution activated
+2026-06-09 18:32:12.552 - Table output.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.552 - Table output.0 - Step info: nrinput=1 nroutput=0
+2026-06-09 18:32:12.552 - Table output.0 - !BaseStep.Log.GotPreviousStep!
+2026-06-09 18:32:12.552 - Table output.0 - input rel is 1:1
+2026-06-09 18:32:12.552 - Table output.0 - Found input rowset [Select values.0 - Table output.0]
+2026-06-09 18:32:12.552 - Table output.0 - Finished dispatching
+2026-06-09 18:32:12.553 - Transformation FactTableIncremental -  Transformation has allocated a new step: [Table output].0
+2026-06-09 18:32:12.553 - Transformation FactTableIncremental -  Transformation is about to allocate step [Table input] of type [TableInput]
+2026-06-09 18:32:12.553 - Table input.0 - distribution activated
+2026-06-09 18:32:12.553 - Table input.0 - Starting allocation of buffers & new threads...
+2026-06-09 18:32:12.553 - Table input.0 - Step info: nrinput=0 nroutput=1
+2026-06-09 18:32:12.553 - Table input.0 - output rel. is  1:1
+2026-06-09 18:32:12.553 - Table input.0 - Found output rowset [Table input.0 - Select values.0]
+2026-06-09 18:32:12.554 - Table input.0 - Finished dispatching
+2026-06-09 18:32:12.554 - Transformation FactTableIncremental -  Transformation has allocated a new step: [Table input].0
+2026-06-09 18:32:12.554 - Transformation FactTableIncremental - This transformation can be replayed with replay date: 2026/06/09 18:32:12
+2026-06-09 18:32:12.554 - Transformation FactTableIncremental - Initialising 3 steps...
+2026-06-09 18:32:12.555 - Table output.0 - Released server socket on port 0
+2026-06-09 18:32:12.555 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:12.555 - Table output.0 - Connected to database [proojekmandat_dw] (commit=1000)
+2026-06-09 18:32:12.554 - Select values.0 - Released server socket on port 0
+2026-06-09 18:32:12.555 - Table input.0 - Released server socket on port 0
+2026-06-09 18:32:12.555 - proojekmandat_dw - New database connection defined
+2026-06-09 18:32:12.556 - Transformation FactTableIncremental - Step [Select values.0] initialized flawlessly.
+2026-06-09 18:32:12.556 - Transformation FactTableIncremental - Step [Table output.0] initialized flawlessly.
+2026-06-09 18:32:12.556 - Transformation FactTableIncremental - Step [Table input.0] initialized flawlessly.
+2026-06-09 18:32:12.557 - Transformation FactTableIncremental - Transformation has allocated 3 threads and 2 rowsets.
+2026-06-09 18:32:12.557 - Select values.0 - Starting to run...
+2026-06-09 18:32:12.755 - Table input.0 - Connected to database...
+2026-06-09 18:32:12.756 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:12.756 - Table input.0 - Starting to run...
+2026-06-09 18:32:12.756 - Table input.0 - SQL query : SELECT
+    l.lamaran_id,
+    du.dim_user_key,
+    dl.dim_lowongan_key,
+    dp.dim_perusahaan_key,
+    ds.dim_status_key,
+    dw.dim_waktu_key,
+    1 AS total_lamaran,
+    l.created_at
+FROM ProjekMandat.dbo.trx_lamaran l
+JOIN ProjekMandat.dbo.ref_lowongan_kerja rk
+    ON l.lowongan_id = rk.lowongan_id
+JOIN ProjekMandat_DW.dbo.dim_user du
+    ON l.user_id = du.user_id
+JOIN ProjekMandat_DW.dbo.dim_lowongan dl
+    ON l.lowongan_id = dl.lowongan_id
+JOIN ProjekMandat_DW.dbo.dim_perusahaan dp
+    ON rk.perusahaan_id = dp.perusahaan_id
+JOIN ProjekMandat_DW.dbo.dim_status ds
+    ON l.status_id = ds.status_id
+JOIN ProjekMandat_DW.dbo.dim_waktu dw
+    ON CAST(l.tanggal_lamar AS DATE) = dw.tanggal
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM ProjekMandat_DW.dbo.fact_lamaran f
+    WHERE f.lamaran_id = l.lamaran_id
+);
+2026-06-09 18:32:12.761 - Table output.0 - !TableInput.Log.ConnectedToDatabase!
+2026-06-09 18:32:12.762 - proojekmandat_dw - Auto commit off
+2026-06-09 18:32:12.763 - Table output.0 - Starting to run...
+2026-06-09 18:32:13.572 - Table input.0 - Finished reading query, closing connection
+2026-06-09 18:32:13.574 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:13.575 - Table input.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:13.576 - Select values.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:13.587 - proojekmandat_dw - Connection to database closed!
+2026-06-09 18:32:13.588 - Table output.0 - Finished processing (I=0, O=0, R=0, W=0, U=0, E=0)
+2026-06-09 18:32:13.589 - JobAutomation - Starting entry [Success]
+2026-06-09 18:32:13.590 - JobAutomation - exec(7, 0, Success.0)
+2026-06-09 18:32:13.590 - Success - Starting job entry
+2026-06-09 18:32:13.590 - JobAutomation - Finished job entry [Success] (result=[true])
+2026-06-09 18:32:13.590 - JobAutomation - Finished job entry [Transformation FactTableIncremental] (result=[true])
+2026-06-09 18:32:13.590 - JobAutomation - Finished job entry [Transformation DimWaktu] (result=[true])
+2026-06-09 18:32:13.590 - JobAutomation - Finished job entry [Transformation DimLowongan] (result=[true])
+2026-06-09 18:32:13.590 - JobAutomation - Finished job entry [Transformation Dim_Perusahaan] (result=[true])
+2026-06-09 18:32:13.591 - JobAutomation - Finished job entry [Transformation DimStatus] (result=[true])
+2026-06-09 18:32:13.591 - JobAutomation - Finished job entry [Transformation DimUser] (result=[true])
+2026-06-09 18:32:13.591 - JobAutomation - Job execution finished
+2026-06-09 18:32:13.593 - Kitchen - Finished!
+2026-06-09 18:32:13.593 - Kitchen - Start=2026/06/09 18:32:09.673, Stop=2026/06/09 18:32:13.593
+2026-06-09 18:32:13.594 - Kitchen - Processing ended after 3 seconds.

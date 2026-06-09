@@ -135,30 +135,6 @@ FROM fact_lamaran;
 
 
 --======== EKSPLORASI DW ================
--- CEK NULL FK
-SELECT *
-FROM fact_lamaran
-WHERE dim_user_key IS NULL
-   OR dim_lowongan_key IS NULL
-   OR dim_perusahaan_key IS NULL
-   OR dim_status_key IS NULL
-   OR dim_waktu_key IS NULL;
-
-
-SELECT *
-FROM dim_user
-WHERE user_id = 488;
-
-
-
-SELECT
-    user_id,
-    COUNT(*)
-FROM dim_user
-GROUP BY user_id
-HAVING COUNT(*) > 1;
-
-
 
 DELETE FROM fact_lamaran;
 
@@ -174,4 +150,13 @@ DBCC CHECKIDENT ('dim_status', RESEED, 0);
 DBCC CHECKIDENT ('dim_perusahaan', RESEED, 0);
 DBCC CHECKIDENT ('dim_lowongan', RESEED, 0);
 DBCC CHECKIDENT ('dim_waktu', RESEED, 0);
+
+
+SELECT COUNT(*) AS dim_user FROM dim_user;
+SELECT COUNT(*) AS dim_status FROM dim_status;
+SELECT COUNT(*) AS dim_perusahaan FROM dim_perusahaan;
+SELECT COUNT(*) AS dim_lowongan FROM dim_lowongan;
+SELECT COUNT(*) AS dim_waktu FROM dim_waktu;
+SELECT COUNT(*) AS fact_lamaran FROM fact_lamaran;
+
 

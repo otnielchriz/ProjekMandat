@@ -603,7 +603,7 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>projekMandat_stg</connection>
+    <connection>Projek_Mandat</connection>
     <sql>SELECT
     user_id,
     nama_lengkap,
@@ -612,7 +612,12 @@
     pendidikan_terakhir,
     jurusan,
     created_at
-FROM ref_users;</sql>
+FROM ref_users
+WHERE user_id >
+(
+    SELECT ISNULL(MAX(user_id),0)
+    FROM ProjekMandat_dw.dbo.dim_user
+);</sql>
     <limit>0</limit>
     <lookup/>
     <execute_each_row>N</execute_each_row>
@@ -807,7 +812,7 @@ FROM ref_users;</sql>
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>ProjekMandat_DW</connection>
+    <connection>proojekmandat_dw</connection>
     <schema>dbo</schema>
     <table>dim_user</table>
     <commit>1000</commit>

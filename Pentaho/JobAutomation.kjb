@@ -314,7 +314,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\Users\asus Pc\Documents\3.Kuliah\Semester 4\Manajemen Data\Teori\ProjekMandat\Pentaho\Load_DimUser.ktr</filename>
+      <filename>${Internal.Entry.Current.Directory}/Load_DimUser.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -353,7 +353,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\Users\asus Pc\Documents\3.Kuliah\Semester 4\Manajemen Data\Teori\ProjekMandat\Pentaho\Load_DimStatus.ktr</filename>
+      <filename>${Internal.Entry.Current.Directory}/Load_DimStatus.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -392,7 +392,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\Users\asus Pc\Documents\3.Kuliah\Semester 4\Manajemen Data\Teori\ProjekMandat\Pentaho\Load_DimPerusahaan.ktr</filename>
+      <filename>${Internal.Entry.Current.Directory}/Load_DimPerusahaan.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -431,7 +431,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\Users\asus Pc\Documents\3.Kuliah\Semester 4\Manajemen Data\Teori\ProjekMandat\Pentaho\Load_DimLowongan.ktr</filename>
+      <filename>${Internal.Entry.Current.Directory}/Load_DimLowongan.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -470,7 +470,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\Users\asus Pc\Documents\3.Kuliah\Semester 4\Manajemen Data\Teori\ProjekMandat\Pentaho\Load_DimWaktu.ktr</filename>
+      <filename>${Internal.Entry.Current.Directory}/Load_DimWaktu.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -509,7 +509,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\Users\asus Pc\Documents\3.Kuliah\Semester 4\Manajemen Data\Teori\ProjekMandat\Pentaho\Load_FactTable.ktr</filename>
+      <filename>${Internal.Entry.Current.Directory}/Load_FactTable.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
